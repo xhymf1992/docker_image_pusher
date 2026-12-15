@@ -1,1 +1,1 @@
-docker.io/python:3.12.7-alpine
+sizx/dm8
